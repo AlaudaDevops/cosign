@@ -2,6 +2,8 @@ module github.com/sigstore/cosign/v3
 
 go 1.27.0
 
+toolchain go1.27.4
+
 require (
 	cloud.google.com/go/compute/metadata v0.10.0
 	cuelang.org/go v0.17.1
